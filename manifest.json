@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "LastActive - Switch to Last Active Tab",
   "short_name": "LastActive",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "homepage_url": "https://github.com/vaghinakpetrosyan/switch-to-last-active-tab",
   "description": "Jump between your current and last active tab with a keyboard shortcut or the toolbar icon.",
   "minimum_chrome_version": "102",
