@@ -1,0 +1,20 @@
+DESCRIPTION
+
+LastActive takes you back to the tab you were just using, like the "Last/Recall" button on a TV remote. 
+Press Ctrl+Shift+Z (Control+Shift+Z on Mac) or click the toolbar icon to switch, then do it again to return.
+
+- Works separately in each window
+- If your last tab was closed, goes to the one you used before it
+- No ads, no tracking and no data collection
+
+Ctrl+Shift+Z is also Redo in some apps. You can choose another shortcut at edge://extensions/shortcuts.
+
+LastActive can't read your pages, web addresses or browsing history. It only keeps numeric tab and window IDs while your browser is open.
+
+STORAGE PERMISSION JUSTIFICATION
+
+Stores numeric tab and window IDs for the current browser session, to identify the last active tab. No browsing data is collected or transmitted.
+
+PRIVACY
+
+Collects no personal data. Uses no remote code.
